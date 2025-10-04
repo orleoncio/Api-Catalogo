@@ -12,7 +12,7 @@ using System.Text.Json;
 namespace APICatalogo.Controllers
 {
     [ApiController]
-    [Route("[controller]")]
+    [Route("api/[controller]")]
     public class ProdutosController : ControllerBase
     {
         private readonly IUnitOfWork _uof;

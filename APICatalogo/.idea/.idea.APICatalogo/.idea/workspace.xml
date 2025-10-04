@@ -9,33 +9,24 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="06d29c6f-6007-4839-990e-c4f80d786223" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.vs/APICatalogo/DesignTimeBuild/.dtbcache.v2" beforeDir="false" afterPath="$PROJECT_DIR$/.vs/APICatalogo/DesignTimeBuild/.dtbcache.v2" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.vs/APICatalogo/v17/.futdcache.v2" beforeDir="false" afterPath="$PROJECT_DIR$/.vs/APICatalogo/v17/.futdcache.v2" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.vs/APICatalogo/v17/.suo" beforeDir="false" afterPath="$PROJECT_DIR$/.vs/APICatalogo/v17/.suo" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.vs/APICatalogo/v17/DocumentLayout.backup.json" beforeDir="false" afterPath="$PROJECT_DIR$/.vs/APICatalogo/v17/DocumentLayout.backup.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.vs/APICatalogo/v17/DocumentLayout.json" beforeDir="false" afterPath="$PROJECT_DIR$/.vs/APICatalogo/v17/DocumentLayout.json" afterDir="false" />
+    <list default="true" id="926f5ffd-a1f5-4e62-bc6c-4407d5c05a28" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/APICatalogo.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo.sln.DotSettings.user" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/APICatalogo/Controllers/AuthController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/Controllers/AuthController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/APICatalogo/Controllers/CategoriasController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/Controllers/CategoriasController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/APICatalogo/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/APICatalogo/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/appsettings.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/bin/Debug/net8.0/APICatalogo.dll" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/bin/Debug/net8.0/APICatalogo.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/bin/Debug/net8.0/APICatalogo.exe" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/bin/Debug/net8.0/APICatalogo.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/bin/Debug/net8.0/APICatalogo.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/bin/Debug/net8.0/APICatalogo.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/APICatalogo.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/APICatalogo.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/APICatalogo.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/APICatalogo.csproj.nuget.g.props" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/APICatalogo/bin/Debug/net8.0/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/bin/Debug/net8.0/appsettings.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.csproj.FileListAbsolute.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.dll" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.genruntimeconfig.cache" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.genruntimeconfig.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/APICatalogo.sourcelink.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/apphost.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/ref/APICatalogo.dll" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/ref/APICatalogo.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/refint/APICatalogo.dll" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/Debug/net8.0/refint/APICatalogo.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/APICatalogo/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/APICatalogo/obj/project.nuget.cache" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,18 +34,27 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="DpaMonitoringSettings">
-    <option name="firstShow" value="false" />
+    <option name="autoShow" value="false" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
   </component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/9e6ecf3790a24c43487ae724bf9ea8185bdedaf6c28da376d6ea862e66453/WebApplicationBuilder.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/3e6cfa91023d4528a577156f118914ae141b0/b2/88787306/JwtSecurityTokenHandler.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/649f9a5315084d038b64e29ea11b1fb5b908/e5/dc7841cc/IConfiguration.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/7462dfe485934fe8b101381ea7f8a32318930/02/13e70385/ClaimValueTypes.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/7462dfe485934fe8b101381ea7f8a32318930/fe/3080636b/ClaimTypes.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/83d4168933654464a5c8113b78f4dca6408a0/a8/115471a9/IActionResult.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/af4d3aff100447d99509a5a8d2ea755f24908/93/47629524/ILogger`1.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/3762d68b262a12e791b5994fdf443d3c8fca5d94a67de27b4c94a92e4ba170/Claim.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/7d382df578ec93391918cfaa4ce7f4b8f35c9aed1241d6556dc9be26df13c/IdentityUser.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/d8d9726f3deb1bbf671f5b791e4dc3e0338219a996f439ad2a69024b825c60/UserManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/f9342fb513b7b524925c79d9822cd3ecaf072c50231aa3b469875f4c2cdf/IdentityDbContext.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 5
+  &quot;associatedIndex&quot;: 3
 }</component>
-  <component name="ProjectId" id="306n14rPVfhDY5HMOOGh9sd7I6b" />
+  <component name="ProjectId" id="334rwaM2PdBdFPP0GLnZWwmwRIv" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -62,21 +62,17 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;.NET Launch Settings Profile.APICatalogo: IIS Express.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Launch Settings Profile.APICatalogo: https.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.sourceCode.C#&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected=".NET Launch Settings Profile.APICatalogo: https">
+  <component name="RunManager" selected=".NET Launch Settings Profile.APICatalogo: IIS Express">
     <configuration name="APICatalogo: IIS Express" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/APICatalogo/APICatalogo.csproj" />
       <option name="LAUNCH_PROFILE_TFM" value="net8.0" />
@@ -123,18 +119,19 @@
       </method>
     </configuration>
   </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="06d29c6f-6007-4839-990e-c4f80d786223" name="Changes" comment="" />
-      <created>1752956675770</created>
+      <changelist id="926f5ffd-a1f5-4e62-bc6c-4407d5c05a28" name="Changes" comment="" />
+      <created>1758587426436</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1752956675770</updated>
-      <workItem from="1752956681154" duration="2162000" />
-      <workItem from="1758375636039" duration="684000" />
-      <workItem from="1758471826283" duration="246000" />
-      <workItem from="1758473437956" duration="2632000" />
-      <workItem from="1759448024371" duration="17000" />
+      <updated>1758587426436</updated>
+      <workItem from="1758587427906" duration="4129000" />
+      <workItem from="1758723847536" duration="4641000" />
+      <workItem from="1758802385349" duration="2477000" />
+      <workItem from="1758811444153" duration="10431000" />
+      <workItem from="1758941975475" duration="4359000" />
     </task>
     <servers />
   </component>
@@ -144,23 +141,5 @@
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
-          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
-          <option name="timeStamp" value="1" />
-        </breakpoint>
-        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
-          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
-          <option name="timeStamp" value="2" />
-        </breakpoint>
-        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
-          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
-          <option name="timeStamp" value="3" />
-        </breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
 </project>

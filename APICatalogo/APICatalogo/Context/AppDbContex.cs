@@ -1,6 +1,7 @@
 ﻿using APICatalogo.Models;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
+
 namespace APICatalogo.Context;
 
 public class AppDbContex : IdentityDbContext<ApplicationUser>
